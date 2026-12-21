@@ -3,7 +3,7 @@
   Source of truth: profile/data.yaml
   Build:           profile/build.ts
   Pipeline:        .github/workflows/build-profile.yml (nightly @ 03:00 UTC)
-  Generated:       2026-12-20T09:08:41.381Z
+  Generated:       2026-12-21T10:15:34.660Z
 -->
 
 <div align="center">
@@ -262,7 +262,7 @@ Unifies mobile-web vibration across iOS (the checkbox-switch workaround for Safa
 <sub>
   built from <code>profile/build.ts</code> ·
   pinged demos ·
-  regenerated nightly · last build <code>2026-12-20T09:08:41.381Z</code>
+  regenerated nightly · last build <code>2026-12-21T10:15:34.660Z</code>
 </sub>
 
 </div>
